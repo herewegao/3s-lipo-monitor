@@ -1,0 +1,690 @@
+{
+  "physical_orphan_copper_over_002_mm2": [],
+  "minimum_soldermask_pad_area_frac": [
+    0.9999999999999993,
+    "U5.3",
+    1
+  ],
+  "minimum_paste_pad_area_frac": [
+    0.7800373030125133,
+    "C208.2",
+    1
+  ],
+  "opens": {},
+  "shorts": [],
+  "all_nets": 79,
+  "named_nets": 47,
+  "component_pads": 249,
+  "PTH": 160,
+  "component_PTH": 27,
+  "vias": 133,
+  "NPTH": 4,
+  "number_of_copper_islands_after_drilling": {
+    "1": 162,
+    "2": 74
+  },
+  "all_component_mask_and_smd_paste_centres_or_area_pass": true,
+  "all_via_centres_tented": true,
+  "films": {
+    "Gerber_TopLayer.GTL": {
+      "objects_or_polygons": 166,
+      "area_mm2": 904.0134
+    },
+    "Gerber_BottomLayer.GBL": {
+      "objects_or_polygons": 78,
+      "area_mm2": 950.7355
+    },
+    "Gerber_TopSolderMaskLayer.GTS": {
+      "objects_or_polygons": 253,
+      "area_mm2": 420.1581
+    },
+    "Gerber_TopPasteMaskLayer.GTP": {
+      "objects_or_polygons": 222,
+      "area_mm2": 236.6096
+    },
+    "Gerber_TopSilkscreenLayer.GTO": {
+      "objects_or_polygons": 237,
+      "area_mm2": 141.8092
+    },
+    "Gerber_BottomSolderMaskLayer.GBS": {
+      "objects_or_polygons": 31,
+      "area_mm2": 136.4645
+    },
+    "Gerber_BottomSilkscreenLayer.GBO": {
+      "objects_or_polygons": 77,
+      "area_mm2": 102.8492
+    }
+  },
+  "source_to_gerber_symmetric_difference_mm2": {
+    "Gerber_TopLayer.GTL": 0.052489,
+    "Gerber_BottomLayer.GBL": 0.006908,
+    "Gerber_TopSolderMaskLayer.GTS": 0.05697,
+    "Gerber_TopPasteMaskLayer.GTP": 0.034144,
+    "Gerber_TopSilkscreenLayer.GTO": 35.255424,
+    "Gerber_BottomSolderMaskLayer.GBS": 0.00396,
+    "Gerber_BottomSilkscreenLayer.GBO": 15.080577
+  },
+  "relay_layer_pad_and_hole": [
+    [
+      "2",
+      1,
+      2.15,
+      1.524
+    ],
+    [
+      "2",
+      2,
+      2.794,
+      1.524
+    ],
+    [
+      "5",
+      1,
+      2.15,
+      1.524
+    ],
+    [
+      "5",
+      2,
+      2.794,
+      1.524
+    ],
+    [
+      "4",
+      1,
+      2.15,
+      1.524
+    ],
+    [
+      "4",
+      2,
+      2.794,
+      1.524
+    ],
+    [
+      "1",
+      1,
+      2.15,
+      1.524
+    ],
+    [
+      "1",
+      2,
+      2.794,
+      1.524
+    ],
+    [
+      "3",
+      1,
+      2.15,
+      1.524
+    ],
+    [
+      "3",
+      2,
+      2.794,
+      1.524
+    ]
+  ],
+  "source_pcb_sha256": "be48559db74e8238a06d8dc2d0e2892a245f93e8553240a12f5cab577d6c55f1",
+  "native_zip_sha256": "21d485183f82d78fde312f9a4d557c1f0ce564a5e892ad988bbac8788b85a04c",
+  "readback": "Gerbonara RS-274X and Excellon; physical net connectivity on copper after PTH/NPTH removal. Plated barrels join layers; check every component pad and named net.",
+  "native_probe_table": {
+    "pins": 249,
+    "named_nets": 47,
+    "distinct_native_net_names": 47
+  },
+  "native_copper_shape_difference_mm2": {
+    "Gerber_TopLayer.GTL": 0.052489,
+    "Gerber_BottomLayer.GBL": 0.006908
+  },
+  "native_interpretation_note": "Solder-mask/paste openings and net connectivity are checked from the actual films. Native vector font and aperture placement tolerances can differ from the independent offline silk representation.",
+  "auxiliary_layer_comparison_scope": "The absolute copper symmetric differences compare actual native D-code artwork to native source pads/tracks/vias and decoded cached pours. The mask/paste geometry is also checked for opening on each part pad. The non-native font-outline XOR listed for silk is diagnostic only; native label artwork is retained byte-for-byte.",
+  "auxiliary_native_plot_object_counts": {
+    "Gerber_TopAssemblyLayer.GTA": 2167,
+    "Gerber_BottomAssemblyLayer.GBA": 57,
+    "Gerber_BoardOutlineLayer.GKO": 8,
+    "Gerber_DocumentLayer.GDL": 62,
+    "Gerber_DrillDrawingLayer.GDD": 5361
+  },
+  "four_corner_NPTH_excellon_xy_diameter_mm": [
+    [
+      3.3,
+      3.3,
+      3.2
+    ],
+    [
+      42.7,
+      3.3,
+      3.2
+    ],
+    [
+      3.3,
+      32.7,
+      3.2
+    ],
+    [
+      42.7,
+      32.7,
+      3.2
+    ]
+  ],
+  "independently_connected_relay_terminal_paths": {
+    "NO": [
+      "RLY1.2",
+      "U2.3"
+    ],
+    "COM": [
+      "RLY1.5",
+      "U2.2"
+    ],
+    "NC": [
+      "RLY1.3",
+      "U2.1"
+    ]
+  },
+  "ordered_board_connector_nets": {
+    "J2": [
+      "BATT_NEG_RAW",
+      "B1_TAP",
+      "B2_TAP",
+      "B3_TAP"
+    ],
+    "JP1": [
+      "BUCK_5V",
+      "5V",
+      "DAP_5V0"
+    ],
+    "J4": [
+      "DAP_5V0",
+      "GND"
+    ],
+    "J1": [
+      "GND",
+      "5V",
+      "SCL",
+      "SDA"
+    ]
+  },
+  "relay_gerber_apertures_and_measured_drills": {
+    "2": {
+      "net": "RELAY_NO",
+      "centre_mm": [
+        29.1001,
+        23.9995
+      ],
+      "finished_drill_mm": 1.524,
+      "top_land_mm": 2.15,
+      "bottom_land_mm": 2.794
+    },
+    "5": {
+      "net": "RELAY_COM",
+      "centre_mm": [
+        14.8999,
+        18.0
+      ],
+      "finished_drill_mm": 1.524,
+      "top_land_mm": 2.15,
+      "bottom_land_mm": 2.794
+    },
+    "4": {
+      "net": "RELAY_COIL_HIGH",
+      "centre_mm": [
+        16.8999,
+        12.0
+      ],
+      "finished_drill_mm": 1.524,
+      "top_land_mm": 2.15,
+      "bottom_land_mm": 2.794
+    },
+    "1": {
+      "net": "GND",
+      "centre_mm": [
+        16.8999,
+        24.0
+      ],
+      "finished_drill_mm": 1.524,
+      "top_land_mm": 2.15,
+      "bottom_land_mm": 2.794
+    },
+    "3": {
+      "net": "RELAY_NC",
+      "centre_mm": [
+        29.1001,
+        12.0005
+      ],
+      "finished_drill_mm": 1.524,
+      "top_land_mm": 2.15,
+      "bottom_land_mm": 2.794
+    }
+  },
+  "archive_files_sha256": {
+    "Gerber_TopLayer.GTL": "610d444e8abd11b300c11567c3a1002d868952ffc21708d7d0f74c3af54e00fe",
+    "Gerber_BottomLayer.GBL": "3593bda6879f13232b592a11229ba85a4815511e07cf2ece8b76978d08792940",
+    "Gerber_TopSilkscreenLayer.GTO": "a72ac26450c3da566c624d1131b1b848317b90221feb9ab2f57b01e97576423b",
+    "Gerber_BottomSilkscreenLayer.GBO": "2b6789585dc6d77f0f900172fccccb33036da4d5d52da7c7b9dc67de54d6a9b2",
+    "Gerber_TopSolderMaskLayer.GTS": "9066fb2fbee1b76a92a3ccebcbfed1ad18fedfd2fd851f533ee63b7bb22535ba",
+    "Gerber_BottomSolderMaskLayer.GBS": "0b9bc4005a517e04f9846a35103e7a3b96ac1effd5cf43e884325baabb5afe5b",
+    "Gerber_TopPasteMaskLayer.GTP": "381831565a20ecf347c73dc3ab07f03f8c0b1a6f67b48ab89ed10ba68a2acf5e",
+    "Gerber_TopAssemblyLayer.GTA": "323d03c5b8069dcdf20d9b4bd9d140f5ee0cf82081029f56dd0042f81143be28",
+    "Gerber_BottomAssemblyLayer.GBA": "6b5986fb3db362c9cc66ad850eedbbd2de0f66838185e55bd0ff6bb65c7ba928",
+    "Gerber_BoardOutlineLayer.GKO": "287aef61cd90fb173e8470d67662c2ae784770e6ac4c6f6ceaa9780110dc0a0b",
+    "Gerber_DocumentLayer.GDL": "fcfbfded91fd148125422e412db55b977e58b61b805c0a398914d46c745b87a1",
+    "Gerber_DrillDrawingLayer.GDD": "977f56e9141569beca15240a2407a05ce0fe254ae2f962b54fb99588e20c4d14",
+    "Drill_PTH_Through.DRL": "f10eb22bbe695ba3dd831243cabc109e6a3aa93850e19ce54263be3a46a41eb7",
+    "Drill_NPTH_Through.DRL": "afa3eb707b4d20b986440bfb3d7ce61247851d11b7eae34e1ef6b3eb94a099dd",
+    "Drill_PTH_Through_Via.DRL": "4b7b7b61bd70872ed5e0f205c306d657c09ecabfcc885fb0d39c938896932090",
+    "FlyingProbeTesting.json": "a0b4f13d793d38ad6d3720e9cd4f15cb914fb0547a92495248be884ec18b902f",
+    "PCB下单必读.txt": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+  },
+  "manufacturing_zip": "STC51_3S_Compact_Routed_Gerber.zip",
+  "manufacturing_zip_sha256": "21d485183f82d78fde312f9a4d557c1f0ce564a5e892ad988bbac8788b85a04c",
+  "source_filename": "pcb/PCB1.epcb2",
+  "explicit_tracks_and_holes_check": {
+    "nets": 47,
+    "footprints": 79,
+    "pads": 249,
+    "lineSegments": 1047,
+    "vias": 133,
+    "opens": {},
+    "shorts": [],
+    "clearance_mm": 0.15,
+    "clearance_violations": [],
+    "unconnected_metal": [],
+    "min_gap_by_kind": {
+      "pad/track": [
+        0.17499,
+        [
+          "GND",
+          1,
+          "pad",
+          "C301.2"
+        ],
+        [
+          "KEY_SET_N",
+          1,
+          "track",
+          "9a1b3637ae415e39"
+        ]
+      ],
+      "pad/via": [
+        0.16007,
+        [
+          "BUCK_FB",
+          1,
+          "pad",
+          "C306.1"
+        ],
+        [
+          "RELAY_BASE",
+          1,
+          "via",
+          "601a66fff39753b9"
+        ]
+      ],
+      "pad/pad": [
+        0.21999,
+        [
+          "NC@U203.2",
+          1,
+          "pad",
+          "U203.2"
+        ],
+        [
+          "GND",
+          1,
+          "pad",
+          "U203.3"
+        ]
+      ],
+      "track/via": [
+        0.15227,
+        [
+          "GND",
+          1,
+          "track",
+          "baf5eb5605ad5431"
+        ],
+        [
+          "ADC_B3",
+          1,
+          "via",
+          "e5cc01afddf154c6"
+        ]
+      ],
+      "track/track": [
+        0.161,
+        [
+          "5V",
+          2,
+          "track",
+          "4adf7155f85350a0"
+        ],
+        [
+          "RELAY",
+          2,
+          "track",
+          "a58714eafae65506"
+        ]
+      ],
+      "via/via": [
+        0.16084,
+        [
+          "TAP2_F",
+          1,
+          "via",
+          "8f58beab4fd051ba"
+        ],
+        [
+          "SCL",
+          1,
+          "via",
+          "9694e5ba3e9c55bd"
+        ]
+      ]
+    },
+    "copper_outside": [],
+    "drill_to_drill_min": [
+      0.41981,
+      [
+        "via:7d7cf566ed4c59b8",
+        "via:16befed8c5f75ba9"
+      ]
+    ],
+    "drill_to_drill_under_030": [],
+    "copper_to_edge_min": [
+      0.31029,
+      [
+        "BUZZ",
+        1,
+        "via",
+        "66d16a76b74b5123"
+      ]
+    ],
+    "copper_near_NPTH": []
+  },
+  "recomputed_geometry_from_native_cache": {
+    "nets": 47,
+    "footprints": 79,
+    "pads": 249,
+    "lineSegments": 1047,
+    "vias": 133,
+    "opens": {},
+    "shorts": [],
+    "clearance_mm": 0.15,
+    "clearance_violations": [],
+    "unconnected_metal": [],
+    "min_gap_by_kind": {
+      "pad/track": [
+        0.17499,
+        [
+          "GND",
+          1,
+          "pad",
+          "C301.2"
+        ],
+        [
+          "KEY_SET_N",
+          1,
+          "track",
+          "9a1b3637ae415e39"
+        ]
+      ],
+      "pad/via": [
+        0.16007,
+        [
+          "BUCK_FB",
+          1,
+          "pad",
+          "C306.1"
+        ],
+        [
+          "RELAY_BASE",
+          1,
+          "via",
+          "601a66fff39753b9"
+        ]
+      ],
+      "pad/plane": [
+        0.25619,
+        [
+          "RELAY_NO",
+          1,
+          "pad",
+          "U2.3"
+        ],
+        [
+          "GND",
+          1,
+          "plane",
+          "d368b2c37da4641a.25"
+        ]
+      ],
+      "pad/pad": [
+        0.21999,
+        [
+          "NC@U203.2",
+          1,
+          "pad",
+          "U203.2"
+        ],
+        [
+          "GND",
+          1,
+          "pad",
+          "U203.3"
+        ]
+      ],
+      "plane/track": [
+        0.25634,
+        [
+          "B3_TAP",
+          2,
+          "track",
+          "b1936d8244635dcc"
+        ],
+        [
+          "GND",
+          2,
+          "plane",
+          "32c72d69bfe506c7.9"
+        ]
+      ],
+      "track/via": [
+        0.15227,
+        [
+          "GND",
+          1,
+          "track",
+          "baf5eb5605ad5431"
+        ],
+        [
+          "ADC_B3",
+          1,
+          "via",
+          "e5cc01afddf154c6"
+        ]
+      ],
+      "track/track": [
+        0.161,
+        [
+          "5V",
+          2,
+          "track",
+          "4adf7155f85350a0"
+        ],
+        [
+          "RELAY",
+          2,
+          "track",
+          "a58714eafae65506"
+        ]
+      ],
+      "via/via": [
+        0.16084,
+        [
+          "TAP2_F",
+          1,
+          "via",
+          "8f58beab4fd051ba"
+        ],
+        [
+          "SCL",
+          1,
+          "via",
+          "9694e5ba3e9c55bd"
+        ]
+      ],
+      "plane/via": [
+        0.25634,
+        [
+          "BUCK_EN",
+          2,
+          "via",
+          "fb03b5a89bf354dc"
+        ],
+        [
+          "GND",
+          2,
+          "plane",
+          "32c72d69bfe506c7.2"
+        ]
+      ]
+    },
+    "copper_outside": [],
+    "drill_to_drill_min": [
+      0.41981,
+      [
+        "via:7d7cf566ed4c59b8",
+        "via:16befed8c5f75ba9"
+      ]
+    ],
+    "drill_to_drill_under_030": [],
+    "copper_to_edge_min": [
+      0.31029,
+      [
+        "BUZZ",
+        1,
+        "via",
+        "66d16a76b74b5123"
+      ]
+    ],
+    "copper_near_NPTH": []
+  },
+  "release_method": "Full untouched native EasyEDA Pro manufacturing ZIP. The combined metal-plated drill file contains component and via holes; the additional native via-only drill file is a verified duplicate subset, not additive.",
+  "drill_subset_checked": true,
+  "all_net_connections_explicit": true,
+  "native_drc": {
+    "pcb_issues": 0,
+    "schematic_issues": 1,
+    "source_sha256": "be48559db74e8238a06d8dc2d0e2892a245f93e8553240a12f5cab577d6c55f1"
+  },
+  "bottom_silk_correction": {
+    "previous_pcb_sha256": "293a18d4436ac10a4f75407cfdc08c6ff727e68d618ded9580f73ca4082103d7",
+    "corrected_pcb_sha256": "be48559db74e8238a06d8dc2d0e2892a245f93e8553240a12f5cab577d6c55f1",
+    "previous_native_zip_sha256": "2d140ff137bcbfef0b4615bbfc3effb2734a4b4a8e5e78a935021f7f9196339a",
+    "corrected_native_zip_sha256": "21d485183f82d78fde312f9a4d557c1f0ce564a5e892ad988bbac8788b85a04c",
+    "changed_native_board_objects": {
+      "ATTR": 4,
+      "STRING": 16
+    },
+    "changed_native_fields": {
+      "mirror": 20
+    },
+    "films": {
+      "Drill_NPTH_Through.DRL": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": true,
+        "physical_drill_coordinates_and_diameters_exactly_equal": true,
+        "holes": 4
+      },
+      "Drill_PTH_Through.DRL": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": true,
+        "physical_drill_coordinates_and_diameters_exactly_equal": true,
+        "holes": 160
+      },
+      "Drill_PTH_Through_Via.DRL": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": true,
+        "physical_drill_coordinates_and_diameters_exactly_equal": true,
+        "holes": 133
+      },
+      "Gerber_BoardOutlineLayer.GKO": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": false,
+        "physical_shape_difference_mm2": 0.0
+      },
+      "Gerber_BottomAssemblyLayer.GBA": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": false,
+        "physical_shape_difference_mm2": 0.0
+      },
+      "Gerber_BottomLayer.GBL": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": false,
+        "physical_shape_difference_mm2": 0.0
+      },
+      "Gerber_BottomSilkscreenLayer.GBO": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": false,
+        "physical_shape_difference_mm2": 6.08596074
+      },
+      "Gerber_BottomSolderMaskLayer.GBS": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": false,
+        "physical_shape_difference_mm2": 0.0
+      },
+      "Gerber_DocumentLayer.GDL": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": false,
+        "physical_shape_difference_mm2": 0.0
+      },
+      "Gerber_DrillDrawingLayer.GDD": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": true,
+        "physical_shape_difference_mm2": 0.0
+      },
+      "Gerber_TopAssemblyLayer.GTA": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": false,
+        "physical_shape_difference_mm2": 0.0
+      },
+      "Gerber_TopLayer.GTL": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": false,
+        "physical_shape_difference_mm2": 0.0
+      },
+      "Gerber_TopPasteMaskLayer.GTP": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": false,
+        "physical_shape_difference_mm2": 0.0
+      },
+      "Gerber_TopSilkscreenLayer.GTO": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": false,
+        "physical_shape_difference_mm2": 0.0
+      },
+      "Gerber_TopSolderMaskLayer.GTS": {
+        "identical_plot_or_drill_commands_excluding_comments_and_creation_date": false,
+        "physical_shape_difference_mm2": 0.0
+      }
+    },
+    "back_view": "battery J2 at top, load U2 at right; normalize X to the right and Y down as seen from physical underside.",
+    "glyph_readback": "Isolated actual GND text from front GTO and two back GBO pin legends, normalized to unit extents and compared under four rotations/reflections; higher Jaccard overlap is better.",
+    "previous_GND_glyph_scores": {
+      "11.27,32.40": {
+        "upright": 0.8324,
+        "mirror_x": 0.9699,
+        "mirror_y": 0.8444,
+        "rotated_180": 0.9125
+      },
+      "37.27,27.00": {
+        "upright": 0.8354,
+        "mirror_x": 1.0,
+        "mirror_y": 0.8501,
+        "rotated_180": 0.9225
+      }
+    },
+    "corrected_GND_glyph_scores": {
+      "11.27,32.40": {
+        "upright": 0.9699,
+        "mirror_x": 0.8324,
+        "mirror_y": 0.9125,
+        "rotated_180": 0.8444
+      },
+      "37.27,27.00": {
+        "upright": 1.0,
+        "mirror_x": 0.8354,
+        "mirror_y": 0.9225,
+        "rotated_180": 0.8501
+      }
+    }
+  }
+}

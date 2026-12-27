@@ -1,0 +1,4 @@
+Copyright (C) 1998-2024 Roman Czyborra, Paul Hardy, Qianqian Fang, Andrew Miller, Johnnie Weaver, David Corbett, Nils Moskopp, Rebecca Bettencourt, Ho-Seok Ee, et al. License: SIL Open Font License version 1.1 and GPLv2+: GNU GPL version 2 or later <http://gnu.org/licenses/gpl.html> with the GNU Font Embedding Exception.
+
+The generated CJK bitmap table is a subset of the upstream GNU Unifont.
+Upstream font repository: https://github.com/olikraus/u8g2/blob/master/tools/font/bdf/unifont.bdf

@@ -1,0 +1,13 @@
+[
+  {
+    "type": "warn",
+    "rule": "ATTRMATCHCODE",
+    "primitives": [
+      {
+        "primitiveId": "82d673cbf98239cd",
+        "sheet": "6435410b33235412",
+        "name": "RLY1($1I54)"
+      }
+    ]
+  }
+]

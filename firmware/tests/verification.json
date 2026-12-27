@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-02",
+  "version": "3S FOURLINE CN V1.6",
+  "compile_errors": 0,
+  "compile_warnings": 0,
+  "code_bytes": 6920,
+  "data_bytes": 153.5,
+  "xdata_bytes": 96,
+  "remaining_code_bytes": 1272,
+  "hex_max_address": "0x1b0c",
+  "hex_sha256": "d04ee8001fb97b6ca6c0a7352fe876c679c5e93f58c6b5762af01807ad9b071a",
+  "restored_black_background": true,
+  "animations_enabled": false,
+  "auto_save_seconds": 2,
+  "flashed": true,
+  "flashed_model": "STC89C52RC/LE52RC",
+  "runtime_valid_frames": 3,
+  "last_runtime_frame": "CELL_mV=3948,3964,3963 TOTAL_mV=11875 LIMIT_mV=3000 STATE=NORMAL LOAD=1 BUZZER=0",
+  "appearance_options_are_preview_only": true,
+  "source_sha256": {
+    "battery.c": "9dab95370896f395c2e54e8e10814d118f6be22fae967eac800929bee0804d2c",
+    "battery.h": "deb3d66e5db4536d891521bce296ebfa788afc6b3e299a9a9f5002e3a02034e4",
+    "display.c": "1930257ddfde33d7da905891c116f7aabfe3d94f24b091979be123a4df07eaee",
+    "display.h": "af94250751425fb5408779bba6e565e908bfeb372ec3ac503582887ad40c792b",
+    "display_font.h": "47756ab166e0e4e0379346e0f8961001dd2a535cc36e5499c5f7982633e9ab9a",
+    "hardware.c": "6c0f2b66274e98c2ad3bc18d04ccb1f2f7cc8744e67df40f34774dde34cf8f22",
+    "hardware.h": "641d5b668431cd58f4cbbb9848b0cd4a2367dbd025696d493fe0a501b93a6a1b",
+    "main.c": "81d4f508e3275458a19c821d8ebacfe0613f98944bad1c9c0a1d7f3c3b5d0370",
+    "settings.c": "85f560b10d9cd2f8d530350aa2a4c778ca5e51aa1528e1aeaeffad28e2fe39db",
+    "settings.h": "1d8f47fa3cf82d7277645397e9dc14fc3c1d21eba13e178709d280b199ee20d9"
+  }
+}

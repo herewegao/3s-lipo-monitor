@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-02",
+  "scope": "Single-key schematic presentation. Fourteen named modules with compact circuit placement and no operating instructions on the sheet.",
+  "modules": [
+    "电池输入与降压",
+    "继电器输出",
+    "蜂鸣器",
+    "I²C 上拉",
+    "上电复位",
+    "主控与时钟",
+    "按键",
+    "电源去耦与放电",
+    "串口下载与电平转换",
+    "电源选择",
+    "OLED 与电池接口",
+    "分压与滤波",
+    "模拟开关与模数转换",
+    "反接保护与采样使能"
+  ],
+  "removedExplanations": 35,
+  "preservedManualComponentLabels": 77,
+  "components": 79,
+  "namedNets": 47,
+  "componentPads": 249,
+  "nativeNetlistIdenticalExcludingProjectPathId": true,
+  "nativeERC": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "82d673cbf98239cd",
+          "sheet": "6435410b33235412",
+          "name": "RLY1($1I54)"
+        }
+      ]
+    }
+  ],
+  "nativeElectricalErrors": 0,
+  "changedPrimitivesChecked": 794,
+  "newPrimitiveFormatErrors": 0,
+  "legacyFormatHelper": {
+    "baseline": 628,
+    "revised": 628,
+    "identicalMessages": true
+  },
+  "diagramBounds": {
+    "previous": [
+      35,
+      35,
+      3418,
+      1660
+    ],
+    "revised": [
+      20,
+      20,
+      2320,
+      1365
+    ],
+    "areaReductionPercent": 43.7
+  },
+  "pdfPresentation": "Original vector circuit artwork, white page, drafting grid suppressed; fine paths use consistent print widths.",
+  "pcbUnchanged": true,
+  "gerberUnchanged": true,
+  "hashes": {
+    "schematicBefore": "de473941db140afc8a3863269caf79c1b6d3838b71f26dc95aafd8e501e943bf",
+    "schematicAfter": "f8128703612b63091168d3b2377fff7895bded6d34e1f4487a8a755dbf4711ad",
+    "pdf": "880bd867b3dda0e0c49f721dcfe251b1412244bd8978a70195db0cbed69bc995",
+    "png": "0a7e132362ecea97908d7135c5cc23a49978085db696c17ca48cdab4b0172dc0",
+    "pcb": "be48559db74e8238a06d8dc2d0e2892a245f93e8553240a12f5cab577d6c55f1",
+    "gerber": "21d485183f82d78fde312f9a4d557c1f0ce564a5e892ad988bbac8788b85a04c"
+  }
+}

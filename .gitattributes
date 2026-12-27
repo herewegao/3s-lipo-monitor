@@ -1,0 +1,28 @@
+* text=auto
+*.c -text
+*.h -text
+*.py text
+*.ps1 text
+*.md text
+*.txt text
+*.json text
+*.hex -text
+*.eprj3 -text
+*.esch2 binary
+*.epcb2 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary
+*.step binary
+*.stl binary
+*.3mf binary
+*.pdsprj binary
+/simulation/proteus/TEPADS1115.DLL binary
+*.dxf -text
+*.evar -text
+*.ecfg -text
+*.bat text eol=crlf
+*.csv text eol=crlf
+*.uvproj text eol=lf
